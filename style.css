@@ -1,0 +1,142 @@
+body {
+    background: #0d8b77;
+    font-family: Arial, sans-serif;
+    padding: 40px;
+}
+
+.quote-wrapper {
+    max-width: 600px;
+    margin: 0 auto;  
+}
+
+blockquote {
+    background: #fff;
+    border-left: 6px solid #7cc7bd;
+    padding: 30px 40px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    position: relative;
+}
+
+.quote-icon {
+    font-size: 40px;
+    color: #0d8b77;
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    font-weight: bold;
+}
+
+blockquote p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-top: 15px;
+    color: #333;
+}
+
+blockquote footer {
+    margin-top: 20px;
+    text-align: right;
+    font-weight: bold;
+    color: #0d8b77;
+    font-size: 16px;
+}
+
+/* Button Section */
+.quote-buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.quote-buttons button {
+    flex: 1;
+    padding: 12px;
+    background: #fff;
+    border: 2px solid #0d8b77;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    color: #0d8b77;
+    transition: 0.2s;
+}
+
+.quote-buttons button:hover {
+    background: #0d8b77;
+    color: #fff;
+}
+
+.overlay {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 300px;
+    height: 300px;
+    margin-left: -150px;
+    margin-top: -150px;
+    background: white;
+    border: 5px solid black;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+}
+
+/* checkmark animation */
+.checkmark__circle {
+    stroke-dasharray: 480;
+    stroke-dashoffset: 480;
+    animation: stroke 0.6s forwards;
+}
+.checkmark__check {
+    stroke-dasharray: 70;
+    stroke-dashoffset: 70;
+    animation: stroke 0.3s 0.8s forwards;
+}
+
+/* cross animation */
+.crossmark__circle {
+    stroke-dasharray: 480;
+    stroke-dashoffset: 480;
+    animation: stroke 0.6s forwards;
+}
+.crossmark__cross1,
+.crossmark__cross2 {
+    stroke-dasharray: 40;
+    stroke-dashoffset: 40;
+    animation: stroke 0.3s 0.8s forwards;
+}
+
+@keyframes stroke {
+    100% { stroke-dashoffset: 0; }
+}
+
+
+.overlay svg {
+    width: 150px;
+    height: 150px;
+}
+
+/* Correct checkmark strokes */
+.checkmark,
+.checkmark__circle,
+.checkmark__check {
+    stroke: #28a745;        /* GREEN */
+    stroke-width: 6;
+    fill: none;
+}
+
+/* Wrong cross strokes */
+.crossmark,
+.crossmark__circle,
+.crossmark__cross1,
+.crossmark__cross2 {
+    stroke: #dc3545;        /* RED */
+    stroke-width: 6;
+    fill: none;
+}
+
+
