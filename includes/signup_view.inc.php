@@ -6,16 +6,21 @@
 
         if (isset($_SESSION["signup_data"]["username"]) && !isset($_SESSION["errors_signup"]["username_taken"])) {
             echo '<input type="text" name="username" placeholder="Username" value="' . $_SESSION["signup_data"]["username"] . '">';
+            echo "<br>";
         } else {
             echo '<input type="text" name="username" placeholder="Username">';
+            echo "<br>";
         }
 
         echo '<input type="password" name="pwd" placeholder="Password">';
+        echo "<br>";
 
         if (isset($_SESSION["signup_data"]["email"]) && !isset($_SESSION["errors_signup"]["email_used"]) && !isset($_SESSION["errors_signup"]["email_invalid"])) {
             echo '<input type="text" name="email" placeholder="Email" value="' . $_SESSION["signup_data"]["email"] . '">';
+            echo "<br>";
         } else {
             echo '<input type="text" name="email" placeholder="Email">';
+            echo "<br>";
         }
     }
 
@@ -37,3 +42,4 @@
             echo "Signup success";
         }
     }
+
