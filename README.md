@@ -1,11 +1,4 @@
-# Projekt-Handout – Quotes Guesser
-
-Fach: BIN
-Projektname: Quotes Guesser
-Projektteam:
-Jan – Backend, Login-/Signup-System,Sicherheit, PHP, Handout, Präsentation
-
-Niklas – Datenbank, Datenaufbereitung, Spielmechanik, Frontend-Animation
+# Quotes Guesser
 
 ### 1. Ursprung und Entstehung der Quotes
 
@@ -160,14 +153,8 @@ Deutlich problematischer war der Discord-Chat-Log mit:
 Diese Probleme wurden durch Anpassung des Python-Skriptes und
 manuelle Nachbearbeitung gelöst.
 
-11. Testphase
 
-Das Spiel wurde am 12.12 mit
-Niklas, Jan, Lee und Sarah getestet.
-Dabei wurden Spielfluss, Verständlichkeit und Stabilität überprüft
-und einzelne Fehler behoben .
-
-12. Zeitplanung, Zusammenarbeit und Ausblick
+11. Zeitplanung, Zusammenarbeit und Ausblick
 
 Die Projektarbeit begann frühzeitig, wuchs jedoch durch neue Ideen stetig an,
 wodurch es gegen Ende zeitlich knapp wurde.
@@ -179,7 +166,7 @@ Mehrspieler-Modus an einem PC
 Rundenbasierte Spielmodi
 Highscore-System
 
-13. Fazit
+12. Fazit
 
 Quotes Guesser verbindet persönliche Erinnerungen mit fundierter Webentwicklung.
 Das Projekt zeigt technische Kompetenz, Teamarbeit und reflektiertes Vorgehen und
